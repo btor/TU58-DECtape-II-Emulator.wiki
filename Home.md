@@ -1,6 +1,5 @@
 ### Welcome to the TU58-DECtape-II-Emulator wiki!
 
-Verion: April 2014
 ![Tu58 Emulator](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-arduino.png)
 ### Purpose
 
