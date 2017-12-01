@@ -2,7 +2,7 @@
 
 Verion: April 2014
 ![Arduino](tu58-arduino.png)
-
+![Arduino](https://github.com/btor/TU58-DECtape-II-Emulator/master/imges/tu58-arduino.png|alt=Arduino)
 ### Purpose
 
 To emulate the Digital Equipment TU58 DECtape II using a microcontroller and a SD-card. 
