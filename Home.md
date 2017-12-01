@@ -75,7 +75,7 @@ Select TU58-90.dsk using the buttons as disk image0, and TU58-91.dsk as disk ima
 We will use disk image0 to boot XXDP, disk image1 will be used as a test drive, any data on this tape will 
 be overwritten!
 		
-A step-by-step XXDP guide is available in [XXDP howto](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/xxdp.TXT)
+A step-by-step XXDP TU58 diagdostic (booting XXDP from RT11) is available in [XXDP howto](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/xxdp.TXT)
 
 ![Display & keyboard circuit diagram](circuit_diagram.png)
 
