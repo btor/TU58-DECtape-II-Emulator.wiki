@@ -75,13 +75,17 @@ Select TU58-90.dsk using the buttons as disk image0, and TU58-91.dsk as disk ima
 We will use disk image0 to boot XXDP, disk image1 will be used as a test drive, any data on this tape will 
 be overwritten!
 		
-A step-by-step guide is available in xxdp.txt
+A step-by-step XXDP guide is available in [XXDP howto](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/xxdp.txt)
 
 ![Display & keyboard circuit diagram](circuit_diagram.png)
+
+Display & keyboard circuit diagram
 
 ![TU58 display](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-display.png)
 
 ![TU58 connected to a PDP11/23](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-arduino-and-lsi11.png)
+
+The TU58 Emulator connected to a PDP11/23 Computer.
 
 ![TU58 Emulator Components](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-01.png)
 Components (left to right): 16x2 character LCD, Serial Arduino, 
