@@ -1,8 +1,7 @@
 ### Welcome to the TU58-DECtape-II-Emulator wiki!
 
 Verion: April 2014
-![Arduino](tu58-arduino.png)
-![Arduino](https://github.com/btor/TU58-DECtape-II-Emulator/master/imges/tu58-arduino.png|alt=Arduino)
+![Tu58 Emulator](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-arduino.png)
 ### Purpose
 
 To emulate the Digital Equipment TU58 DECtape II using a microcontroller and a SD-card. 
@@ -80,33 +79,33 @@ A step-by-step guide is available in xxdp.txt
 
 ![Display & keyboard circuit diagram](circuit_diagram.png)
 
-![TU58 display](tu58-display.png)
+![TU58 display](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-display.png)
 
-![TU58 connected to a PDP11/23](tu58-arduino-and-lsi11.png)
+![TU58 connected to a PDP11/23](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-arduino-and-lsi11.png)
 
-![](tu58-ard-01.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-01.png)
 Components (left to right): 16x2 character LCD, Serial Arduino, 
 SD card braekout board with 5 to 3.3 V level shifter and arduino prototyping board with coustom-made keyboard.
 The keyboard is mounted 6 mm above the prototyping board. 
 The enclosure is and the SD breakout board is available fom http://www.adafruit.com
 
-![](tu58-ard-02.png)
-![](tu58-dev.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-02.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-dev.png)
 Development system with Arduino Mega1280, with the LCD shield, 
 SD breakout board with active 5 to 3.3 V level shifter and a TTL-to-RS232 interface.
 
-![](Leonardo.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/Leonardo.png)
 Arduino Leonardo without LCD. Menu settings and activity monitoring are implemented usig serial emulation via USB interface. The virtual serial port is connected to a VT100 compatible terminal emulator (Settings: 115200 Baud, 8 bit, no parity, one stop bit). A TTL-to-RS232 interface should be attached to the TX and RX lines. Arduino Mega1280 or Mega 2560 can also be used this way. 
 
-![](putty_activity.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_activity.png)
 Monitoring TU58 atcivity using the serial interface, connected to a VT100 compatible terminal emulator (putty).  
 
-![](putty_menu.png)
+![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_menu.png)
 Menu settings using the serial interface, connected to a VT100 compatible terminal emulator (putty).  
 
 Circuit diagrams without SD card connections:
-[Circuit diagram for Arduino Leonardo](Tu58-Leonardo_Circuit_diagram.pdf)
+[Circuit diagram for Arduino Leonardo](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/Tu58-Leonardo_Circuit_diagram.pdf)
 
-[Circuit diagram for Arduino Mega1280 & Mega2560](Tu58-Mega_Circuit_diagram.pdf) 
+[Circuit diagram for Arduino Mega1280 & Mega2560](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/Tu58-Mega_Circuit_diagram.pdf) 
 
 The SD card connections are documented in the header of the tu58.ino file.
