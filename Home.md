@@ -83,24 +83,28 @@ A step-by-step guide is available in xxdp.txt
 
 ![TU58 connected to a PDP11/23](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-arduino-and-lsi11.png)
 
-![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-01.png)
+![TU58 Emulator Components](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-01.png)
 Components (left to right): 16x2 character LCD, Serial Arduino, 
-SD card braekout board with 5 to 3.3 V level shifter and arduino prototyping board with coustom-made keyboard.
+SD card breakout board with 5 to 3.3 V level shifter and arduino prototyping board with coustom-made keyboard.
 The keyboard is mounted 6 mm above the prototyping board. 
 The enclosure is and the SD breakout board is available fom http://www.adafruit.com
 
 ![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-ard-02.png)
 ![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/tu58-dev.png)
+
 Development system with Arduino Mega1280, with the LCD shield, 
 SD breakout board with active 5 to 3.3 V level shifter and a TTL-to-RS232 interface.
 
-![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/Leonardo.png)
+![TU58 Emulator with Arduino Leonardo](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/Leonardo.png)
+
 Arduino Leonardo without LCD. Menu settings and activity monitoring are implemented usig serial emulation via USB interface. The virtual serial port is connected to a VT100 compatible terminal emulator (Settings: 115200 Baud, 8 bit, no parity, one stop bit). A TTL-to-RS232 interface should be attached to the TX and RX lines. Arduino Mega1280 or Mega 2560 can also be used this way. 
 
-![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_activity.png)
+![TU58 Emulator with Arduino Mega](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_activity.png)
+
 Monitoring TU58 atcivity using the serial interface, connected to a VT100 compatible terminal emulator (putty).  
 
-![](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_menu.png)
+![TU58 Emulator VT100 Menu](https://github.com/btor/TU58-DECtape-II-Emulator/blob/master/images/putty_menu.png)
+
 Menu settings using the serial interface, connected to a VT100 compatible terminal emulator (putty).  
 
 Circuit diagrams without SD card connections:
